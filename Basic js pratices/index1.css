@@ -1,0 +1,49 @@
+/* .para{
+    color: #fe5811;
+    font-style: italic;
+    font-size: 3rem;
+    font-weight: bold;
+}
+.parac{
+    color: #cffe11;
+    font-style: italic;
+    font-size:5rem;
+    font-weight: bold;
+}
+button{
+    width: 100px;
+    height: 50px;
+    background-color: #20ebfa;
+}
+.anim{
+    box-shadow: 0 15px 18px 0 rgb(239, 41, 41);
+    opacity: 0.6;
+}
+div{
+   background-color: #38e7f4;
+   width: 20rem;
+   height: 20rem;
+} */
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+input{
+    margin: 5px;
+    padding: 8px;
+    width: 200px;
+
+}
+button{
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+.result{
+    margin-top: 20px;
+    font-style: 18px;
+    
+
+}

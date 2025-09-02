@@ -1,0 +1,170 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fruit List</title>
+</head>
+<body>
+  <h2>Fruit List</h2>
+  <ul id="fruits"></ul>
+
+  <script>
+    const fruits = [
+      { name: "Apple", price: 30 },
+      { name: "Banana", price: 10 }
+    ];
+
+    let output = "";
+    for (let fruit of fruits) {
+      output += `<li>${fruit.name} - ৳${fruit.price}</li>`;
+    }
+
+    document.getElementById("fruits").innerHTML = output;
+  </script>
+</body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<h2>Vote Now</h2>
+<button onclick="voteYes()">Yes</button>
+<button onclick="voteNo()">No</button>
+<p id="result"></p>
+
+<script>
+const votes = { yes: 0, no: 0 };
+
+function voteYes() {
+  votes.yes++;
+  showResult();
+}
+function voteNo() {
+  votes.no++;
+  showResult();
+}
+function showResult() {
+  document.getElementById("result").innerHTML =
+    `Yes: ${votes.yes}, No: ${votes.no}`;
+}
+</script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<h2>Book Info</h2>
+<p id="book"></p>
+
+<script>
+const book = {
+  title: "JavaScript Guide",
+  author: "Mahin",
+  pages: 120
+};
+
+document.getElementById("book").innerHTML =
+  `Title: ${book.title}<br>Author: ${book.author}<br>Pages: ${book.pages}`;
+</script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<h2>Login</h2>
+<input id="username" placeholder="Username" />
+<input type="number" id="password" placeholder="password" >
+ <button onclick="change()">Login</button>
+ <p id="demo"></p>
+<script>
+  const user={ name:"mahin", password:"12345"};
+  function change(){
+    let u= document.getElementById("username").value;
+    let p= document.getElementById("password").value;
+    if(u == user.name && p == user.password ){
+       document.getElementById("demo").innerText="Login successfull";
+    }
+    else{
+       document.getElementById("demo").innerText="Wrong Username & Password";
+    }
+  }
+
+</script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stopwatch</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      padding: 50px;
+    }
+    #display {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+    button {
+      font-size: 18px;
+      margin: 5px;
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Stopwatch</h2>
+  <div id="display">00:00:00</div>
+
+  <button onclick="start()">Start</button>
+  <button onclick="stop()">Stop</button>
+  <button onclick="reset()">Reset</button>
+
+  <script>
+    let seconds = 0;
+    let interval = null;
+
+    function updateDisplay() {
+      let hrs = Math.floor(seconds / 3600);
+      let mins = Math.floor((seconds % 3600) / 60);
+      let secs = seconds % 60;
+
+      document.getElementById("display").innerText =`
+        ${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
+    }
+
+    function pad(val) {
+      return val < 10 ? "0" + val : val;
+    }
+
+    function start() {
+      if (interval) return;
+      interval = setInterval(() => {
+        seconds++;
+        updateDisplay();
+      }, 1000);
+    }
+
+    function stop() {
+      clearInterval(interval);
+      interval = null;
+    }
+
+    function reset() {
+      stop();
+      seconds = 0;
+      updateDisplay();
+    }
+
+    updateDisplay(); // initialize
+  </script>
+
+</body>
+</html>
